@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17132d">
+  <meta name="description" content="Six quick prompts turn your 2026 into a little story worth keeping.">
+  <title>My 2026, Unwrapped</title>
+</head>
+<body>
+  <header class="mast shell"><a class="brand" href="/" aria-label="Unwrapped home"><span>✷</span> UNWRAPPED</a><span class="edition">END-OF-YEAR EDITION <b> / </b> 2026</span></header>
+  <main class="shell">
+    <section id="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> THE PERSONAL YEARBOOK</p>
+          <h1>My 2026,<br><em>Unwrapped.</em></h1>
+          <p class="lede">The big wins, the little wonders, and the song you played one too many times. Turn six quick answers into a story worth keeping.</p>
+          <div class="actions"><button id="start" class="primary">Make my recap <span aria-hidden="true">→</span></button><button id="demo" class="secondary">Try an example</button></div>
+          <p class="note">ABOUT 2 MINUTES <b>·</b> NO SIGN-IN <b>·</b> PRIVATE UNTIL PUBLISHED</p>
+        </div>
+        <div class="cover" aria-hidden="true">
+          <div class="cover-label"><span>✹ &nbsp; YEAR IN REVIEW</span><span>VOL. 26</span></div>
+          <div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div>
+          <span class="spark s1">✦</span><span class="spark s2">✶</span><span class="spark s3">✧</span>
+          <div class="cover-number">20<br>26</div>
+          <div class="cover-label cover-bottom"><span>THE GOOD STUFF<br>IS IN THE DETAILS.</span><span>01 / 06</span></div>
+        </div>
+      </div>
+      <section class="wall" aria-labelledby="wall-title">
+        <div class="wall-head"><div><p class="eyebrow"><span></span> THE COMMUNITY WALL</p><h2 id="wall-title">Years in the wild.</h2></div><p>Little stories people chose to share.</p></div>
+        <div id="wall" class="tiles"></div>
+        <p id="wall-status" class="note" aria-live="polite"></p>
+      </section>
+    </section>
+    <section id="editor" class="panel" hidden>
+      <button class="text-button" id="back-home">← Back home</button>
+      <p class="eyebrow"><span></span> THE RAW MATERIAL</p><h2>Collect your year.</h2>
+      <p>Small moments count. Only include details you’re comfortable sending to the AI and sharing if you publish.</p>
+      <form id="answers"><div id="fields" class="fields"></div><fieldset><legend><b>06</b> How did each quarter feel?</legend><div id="quarters" class="quarters"></div></fieldset>
+        <button id="generate" class="primary">Unwrap my year <span aria-hidden="true">✷</span></button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+    <section id="viewer" class="deck-layout" hidden>
+      <div>
+        <button id="deck-back" class="text-button">← Back home</button>
+        <div id="deck" class="slide" tabindex="0" aria-label="Recap slides; use left and right arrow keys" aria-roledescription="carousel">
+          <div class="progress" id="progress" aria-hidden="true"></div>
+          <div id="slide-content" aria-live="polite"></div>
+        </div>
+        <div class="controls"><button id="prev" class="secondary" aria-label="Previous slide">←</button><span id="count"></span><button id="next" class="secondary" aria-label="Next slide">→</button></div>
+      </div>
+      <aside class="panel side">
+        <p class="eyebrow"><span></span> YOUR 2026 STORY</p>
+        <h2 id="deck-title"></h2>
+        <p id="source"></p>
+        <button id="download" class="primary">Download card <span aria-hidden="true">↓</span></button>
+        <div id="publishing">
+          <p>Publishing creates a link anyone can open. Listing it on the wall is optional.</p>
+          <label class="check"><input id="featured" type="checkbox"> Add my recap to the public wall</label>
+          <button id="publish" class="secondary">Publish recap</button>
+        </div>
+        <div id="sharing" hidden>
+          <button id="copy" class="secondary">Copy recap link</button><input id="share-url" aria-label="Shareable recap URL" readonly>
+          <p id="views"></p><button id="remove" class="text-button" hidden>Remove published copy</button>
+        </div>
+        <p id="deck-status" role="status"></p>
+      </aside>
+    </section>
+    <section id="load" class="panel" hidden><h2>Opening your recap…</h2><p id="load-status" role="status"></p><a href="/">Go home →</a></section>
+  </main>
+  <footer class="shell"><details><summary>About this project</summary><p>Netlify AI Gateway writes the persona, poem and 2027 intention in a server-side Function. Netlify Database stores the recaps you publish, wall listings, view counts and usage limits. The example and fallback work without an AI call.</p></details><span>MADE FOR NETLIFY UNWRAPPED</span></footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
